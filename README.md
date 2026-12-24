@@ -1,2 +1,2 @@
 # sde-internship-practice
-Private practice repo 
+Practice repo 
