@@ -9,7 +9,6 @@ public class LibraryBook {
      */
     public LibraryBook(String bookTitle) {
         this.bookTitle = bookTitle;
-        this.borrower = null;
     }
 
     /**
@@ -46,7 +45,7 @@ public class LibraryBook {
     /**
      * A member wants to borrow book.
      * 
-     * @param member who want to borrow
+     * @param member who wants to borrow
      * @return true if borrow succeeds, update member to borrower;
      *         false if book is already borrowed, borrower unchanged
      */
@@ -62,13 +61,13 @@ public class LibraryBook {
     /**
      * A borrower wants to return book.
      * 
-     * @param borrower who want to return book
+     * @param returningMember who want to return book
      * @return true if return succeeds, update borrower to null;
      *         false if this brower doesn't match with input borrower,
      *         borrower unchanged
      */
-    public boolean returnBy(Member borrower) {
-        if (this.borrower == borrower) {
+    public boolean returnBy(Member returningMember) {
+        if (this.borrower == returningMember) {
             this.borrower = null;
             return true;
         }

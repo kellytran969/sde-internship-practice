@@ -15,7 +15,7 @@ public class Member {
      * 
      * @return name of member
      */
-    public String name() {
+    public String getName() {
         return this.name;
     }
 

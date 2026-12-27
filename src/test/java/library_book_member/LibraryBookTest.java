@@ -13,7 +13,6 @@ public class LibraryBookTest {
     private Member kelly;
     private Member alex;
     private LibraryBook abc;
-    private LibraryBook dce;
 
     @BeforeEach
     void setUp() {
@@ -34,6 +33,7 @@ public class LibraryBookTest {
         assertTrue(kelly.borrowBook(abc));
         assertFalse(abc.isAvailable());
         assertSame(kelly, abc.borrower());
+        assertEquals("Kelly", abc.borrower().getName());
     }
 
     @Test
