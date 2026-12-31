@@ -9,7 +9,7 @@ public class Counter {
      * Create a counter starting at 0 and record it in the class-wide creation count.
      */
     public Counter() {
-        this.count = 0;
+        count = 0;
         totalCreated += 1;
     }
 
@@ -47,10 +47,9 @@ public class Counter {
     public boolean incrementBy(int amount) {
         if (amount < 0) {
             return false;
-        } else {
-            count += amount;
-            return true;
         }
+        count += amount;
+        return true;
     }
 
     /**
